@@ -1,4 +1,4 @@
-## [PureMVC](http://puremvc.github.com/) [TypeScript](https://github.com/puremvc/puremvc-typescript-standard-framework/wiki) Demo: Employee Admin (jQuery)
+## [PureMVC](http://puremvc.github.com/) [TypeScript](https://github.com/puremvc/puremvc-typescript-standard-framework/wiki) Demo: Employee Admin
 This demo illustrates techniques for performing routine client-side maintenance operations in a PureMVC-based TypeScript application.
 
 PureMVC framework and Employee Admin demo library files are loaded using Require.js. UI components
