@@ -1,8 +1,7 @@
 ## [PureMVC](http://puremvc.github.com/) [TypeScript](https://github.com/puremvc/puremvc-typescript-standard-framework/wiki) Demo: Employee Admin
 This demo illustrates techniques for performing routine client-side maintenance operations in a PureMVC-based TypeScript application.
 
-PureMVC framework and Employee Admin demo library files are loaded using Require.js. UI components
-are displayed using jQuery, jQuery UI and jQgrid.
+PureMVC framework and Employee Admin demo library files are loaded using Require.js. UI components are displayed using jQuery, jQuery UI and jQgrid.
 
 The demo is compiled as an AMD module using an Ant script that palliate TypeScript compiler 
 issues building a single module using multiple TypeScript files. TypeScript will probably evolve on
@@ -10,7 +9,8 @@ this point in a near future. The demo will be tested and updated on each new Typ
 release. If it's not sufficiently up to date for you, please open an issue on Github or just send a
 pull request by your own, this will be more than welcome.
 
-* [Live Demo](http://www.tekool.net/blogfiles/puremvc-typescript/puremvc-typescript-demo-jquery-employeeadmin/)
+* [Live Demo](http://puremvc.org/pages/demos/TS/PureMVC_TS_Demo_EmployeeAdmin)
+* [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/TS/PureMVC_TS_Demo_EmployeeAdmin&desc=PureMVC%20TypeScript%20Demo:%20Employee%20Admin)
 * [Discussion](http://www.tekool.net/blog/puremvc-typescript/)
 
 ## Screenshot
